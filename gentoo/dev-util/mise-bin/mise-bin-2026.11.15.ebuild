@@ -1,4 +1,4 @@
-# arch-pkgver: 2026.11.14
+# arch-pkgver: 2026.11.15
 # Ported from pkgbuilds/mise-bin.
 EAPI=8
 

@@ -1,4 +1,4 @@
-# arch-pkgver: 0.2.6
+# arch-pkgver: 0.2.7
 # Ported from pkgbuilds/shibumi-shell.
 # Copyright 2026 Gentoo Authors
 # Distributed under the terms of the MIT license
