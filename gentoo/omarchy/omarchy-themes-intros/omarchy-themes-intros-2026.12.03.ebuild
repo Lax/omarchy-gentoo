@@ -1,4 +1,4 @@
-# arch-pkgver: 2026.12.01
+# arch-pkgver: 2026.12.03
 # Copyright 2026, omarchy-gentoo overlay team
 # Distributed under the terms of the MIT license
 
