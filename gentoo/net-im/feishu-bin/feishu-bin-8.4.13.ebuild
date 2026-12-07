@@ -1,4 +1,4 @@
-# arch-pkgver: 7.72.23
+# arch-pkgver: 8.4.13
 # Ported from pkgbuilds/feishu-bin. Feishu files each build under a
 # per-architecture directory on its CDN, addressed by an opaque path hash
 # (_hash_*) that has to ride every bump: like perplexity's _build pin,
