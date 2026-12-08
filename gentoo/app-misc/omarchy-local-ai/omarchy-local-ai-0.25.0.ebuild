@@ -1,4 +1,4 @@
-# arch-pkgver: 0.24.0
+# arch-pkgver: 0.25.0
 # Ported from pkgbuilds/omarchy-local-ai.
 # Copyright 2026 Gentoo Authors
 # Distributed under the terms of the MIT license
