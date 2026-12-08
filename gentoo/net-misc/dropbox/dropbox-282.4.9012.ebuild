@@ -1,4 +1,4 @@
-# arch-pkgver: 281.4.5455
+# arch-pkgver: 282.4.9012
 # Ported from pkgbuilds/dropbox. Arch generates the desktop entry with
 # gendesk at build time; a static entry ships in FILESDIR here. The tarball's
 # GPG signature is pinned to Dropbox's automatic signing key upstream.
