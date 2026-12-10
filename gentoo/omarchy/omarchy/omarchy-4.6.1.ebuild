@@ -1,4 +1,4 @@
-# arch-pkgver: 4.6.0
+# arch-pkgver: 4.6.1
 # Copyright 2026, omarchy-gentoo overlay team
 # Distributed under the terms of the MIT license
 
@@ -13,8 +13,8 @@ HOMEPAGE="https://github.com/omacom/omarchy"
 # _tag is provenance only; _commit is the single source of truth. Must stay in
 # lockstep with omarchy/omarchy-settings - sync-gentoo refreshes both from the
 # PKGBUILD's _commit/_tag at bump time.
-OMARCHY_TAG=v4.6.0
-OMARCHY_COMMIT=1b37ae97a9c2f52ed8ad156182f6b6505175d10e
+OMARCHY_TAG=v4.6.1
+OMARCHY_COMMIT=9cf54d3968224fa84cb3e8e8c326b62a0f6f4a6c
 # The distfile name carries the commit: the archive content is keyed on the
 # pin, not the version, and a pin move under a stable PV must not keep
 # resolving to the previous pin's cached archive (2026-10-19: the published
