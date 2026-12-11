@@ -1,4 +1,4 @@
-# arch-pkgver: 158.0.4370.61
+# arch-pkgver: 159.0.4402.55
 # Copyright 2026, omarchy-gentoo overlay team
 # Distributed under the terms of the MIT license
 
