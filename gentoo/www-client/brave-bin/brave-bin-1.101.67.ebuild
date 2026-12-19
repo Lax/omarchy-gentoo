@@ -1,4 +1,4 @@
-# arch-pkgver: 1.101.66
+# arch-pkgver: 1.101.67
 # Copyright 2026, omarchy-gentoo overlay team
 # Distributed under the terms of the MIT license
 
