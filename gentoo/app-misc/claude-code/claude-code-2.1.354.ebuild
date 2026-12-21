@@ -1,4 +1,4 @@
-# arch-pkgver: 2.1.353
+# arch-pkgver: 2.1.354
 # Ported from pkgbuilds/claude-code. The binary is a self-contained Bun
 # executable with embedded JS/resources - stripping breaks it. The wrapper
 # suppresses upstream's self-update paths: on Gentoo, Portage is the only
