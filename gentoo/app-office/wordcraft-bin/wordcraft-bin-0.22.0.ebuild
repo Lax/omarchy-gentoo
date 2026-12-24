@@ -1,4 +1,4 @@
-# arch-pkgver: 0.21.0
+# arch-pkgver: 0.22.0
 # Ported from pkgbuilds/wordcraft-bin.
 EAPI=8
 
