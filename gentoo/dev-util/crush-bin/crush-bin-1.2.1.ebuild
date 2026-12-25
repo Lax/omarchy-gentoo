@@ -1,4 +1,4 @@
-# arch-pkgver: 1.2.0
+# arch-pkgver: 1.2.1
 # Ported from pkgbuilds/crush-bin.
 EAPI=8
 
