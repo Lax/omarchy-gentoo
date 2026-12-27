@@ -1,4 +1,4 @@
-# arch-pkgver: 0.1.19_nightly.20261227.6872
+# arch-pkgver: 0.1.19_nightly.20261227.6885
 # Copyright 2026, omarchy-gentoo overlay team
 # Distributed under the terms of the MIT license
 
