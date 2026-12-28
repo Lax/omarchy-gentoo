@@ -1,4 +1,4 @@
-# arch-pkgver: 3.36.4
+# arch-pkgver: 3.36.17
 # Ported from pkgbuilds/cursor-bin. Arch points Cursor at the system
 # electron42 package; Gentoo has no matching electron, so this ebuild keeps
 # the .deb's bundled electron and its own launcher instead of rewriting
@@ -12,7 +12,7 @@ HOMEPAGE="https://www.cursor.com"
 # Upstream's CDN path embeds the release directory commit; it rotates with
 # the production channel. sync-gentoo re-reads _commit from the PKGBUILD on
 # every bump (the 3.23.12-era rotation served 403s until that existed).
-_COMMIT=5bc9968f8fd296fb222e9752a5194c9ae05aa76c
+_COMMIT=5c09263f429eb7cf507fe340eafd085d06af34b3
 SRC_URI="https://downloads.cursor.com/production/${_COMMIT}/linux/x64/deb/amd64/deb/cursor_${PV}_amd64.deb -> ${P}.deb"
 
 S="${WORKDIR}"
