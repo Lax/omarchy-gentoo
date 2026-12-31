@@ -1,4 +1,4 @@
-# arch-pkgver: 0.4.3
+# arch-pkgver: 0.5.0
 # Ported from pkgbuilds/plain.
 EAPI=8
 
