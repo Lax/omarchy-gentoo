@@ -1,4 +1,4 @@
-# arch-pkgver: 7.9
+# arch-pkgver: 8.0
 # Ported from pkgbuilds/maplemono-nf-cn. Upstream publishes the zip under one
 # unversioned URL; the SRC_URI renames it per-PV so the Manifest digest stays
 # bound to the release the PV names.
